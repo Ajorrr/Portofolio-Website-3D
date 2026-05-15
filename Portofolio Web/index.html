@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <title>Portofolio 3D Interaktif</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loader">
+        <div class="spinner"></div>
+        <p>Menyiapkan dunia 3D...</p>
+    </div>
+
+    <!-- Panel Hint -->
+<div id="info-panel">
+    <h2 id="info-title">Welcome To My Portfolio Web</h2>
+    <p id="info-desc">Use WASD to explore this web</p>
+</div>
+
+    <!-- MODAL DETAIL -->
+    <div id="modal-overlay" class="modal-hidden">
+        <div id="modal-content">
+            <button id="modal-close">&times;</button>
+            <h2 id="modal-title"></h2>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- Virtual Joystick untuk Mobile -->
+<div id="mobile-controls" class="hidden">
+    <div id="joystick-zone">
+        <div id="joystick-base">
+            <div id="joystick-stick"></div>
+        </div>
+    </div>
+    <button id="action-btn" class="hidden">SPASI</button>
+</div>
+
+    <canvas id="webgl"></canvas>
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+            "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+        }
+    }
+    </script>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
